@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Portfolio Sofía Ballester</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,400,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+  <!-- Google Fonts OPEN SANS-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Kalam:wght@300;400;700&family=Niconne&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=VT323&display=swap" rel="stylesheet">
+
+<!-- Google Fonts MONTSERRAT -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Kalam:wght@300;400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Niconne&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=VT323&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-navbar" id="navbar">
+    <ul class="navbar-nav">
+      <li><a class="nav-link" href="#section-home">Home</a></li>
+      <li><a class="nav-link" href="#section-portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="#section-about">Sobre mi</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="site-hero" id="section-home">
+    <div class="hero-content">
+      <h1 class="site-heading">Sofía Ballester</h1>
+      <div class="site-subheading">Portfolio</div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="site-section" id="section-portfolio">
+    <div class="container">
+      <h2 class="section-heading">Mi <strong>Portfolio</strong></h2>
+      <div class="portfolio-grid">
+        <a href="img/foto1b.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto1b.jpg" alt="Portfolio 1"></div></a>
+        <a href="img/foto3.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto3.jpg" alt="Portfolio 2"></div></a>
+        <a href="img/foto6.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto6.jpg" alt="Portfolio 3"></div></a>
+        <a href="img/foto11.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto11.jpg" alt="Portfolio 4"></div></a>
+        <a href="img/foto7.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto7.jpg" alt="Portfolio 5"></div></a>
+        <a href="img/foto13.jpg" class="glightbox" data-gallery="portfolio"><div class="portfolio-item"><img src="img/foto13.jpg" alt="Portfolio 6"></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+  <section class="site-section" id="section-about">
+    <div class="container text-center">
+      <h2>Sobre <strong>mi</strong></h2>
+      <p class="lead">Soy estudiante de segundo año en Desarrollo de Aplicaciones Web (DAW), con sólida formación en Bellas Artes y experiencia como Concept Artist profesional en la industria de los videojuegos. Me caracterizo por mi creatividad, gran capacidad para el trabajo en equipo y experiencia en la gestión integral de proyectos.</p>
+      
+      <div class="skills-boxes">
+        <div class="skill-box">Java</div>
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">SQL</div>
+        <div class="skill-box">Paquete Adobe</div>
+        <div class="skill-box">Diseño UX/UI</div>
+        <div class="skill-box">Figma</div>
+        <div class="skill-box">Git</div>
+        <div class="skill-box">Excel</div>
+        <div class="skill-box">JavaScript</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© 2025 - Sofía Ballester</div>
+  </footer>
+
+  <!-- JS navbar scroll -->
+  <script>
+    window.addEventListener("scroll", function() {
+      const navbar = document.getElementById("navbar");
+      if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+      } else {
+        navbar.classList.remove("scrolled");
+      }
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+    const lightbox = GLightbox({
+      selector: '.glightbox'
+    });
+  </script>
+
+</body>
+</html>
